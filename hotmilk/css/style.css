@@ -1,13 +1,19 @@
+@media screen and (max-width: 767px) {
+  body#hotmilk, body#protein {
+    font-size: 2.133vw;
+  }
+}
+
 /* common */
 #wrapper {
   min-width: inherit;
 }
 .inner {
-  max-width: 1000px;
   margin: 0 auto;
+  max-width: 1000px;
 }
 main {
-  font-family: 'Hiragino Kaku Gothic Pro', 'Meiryo', 'メイリオ', 'ＭＳ Ｐゴシック', 'ＭＳ ゴシック', 'Osaka－等幅', sans-serif;
+  font-family: "Hiragino Kaku Gothic Pro", "Meiryo", "メイリオ", "ＭＳ Ｐゴシック", "ＭＳ ゴシック", "Osaka－等幅", sans-serif;
   overflow: hidden;
 }
 main img {
@@ -15,8 +21,8 @@ main img {
 }
 .flex {
   display: flex;
-  justify-content: space-between;
   flex-wrap: wrap;
+  justify-content: space-between;
 }
 .sp_display {
   display: none;
@@ -25,13 +31,22 @@ a {
   transition-duration: 0.3s;
 }
 
+.navbarList__item:nth-child(3):after {
+  opacity: 1;
+}
+
+.navdrawer__item:nth-child(3)::after {
+  opacity: 1;
+}
+
+
 /* mv */
 #mv {
+  background-color: #f9f4e4;
   background-image: url(../img/bottom_wave_bg.png), url(../img/mv_bg.png);
-  background-size: auto;
   background-position: center bottom, center top;
   background-repeat: repeat-x, no-repeat;
-  background-color: #f9f4e4;
+  background-size: auto;
   padding: 43px 0 120px;
 }
 #mv h1 {
@@ -39,41 +54,41 @@ a {
 }
 #mv .menu {
   background-image: url(../img/mv_menu_bg.png);
-  background-size: contain;
   background-position: center top;
   background-repeat: no-repeat;
+  background-size: contain;
   max-width: 1000px;
 }
 #mv .menu li {
-  width: 33.333333%;
-  text-align: center;
   height: 70px;
   position: relative;
+  text-align: center;
+  width: 33.333333%;
 }
 #mv .menu li.new-item img {
-  position: relative;
   bottom: -17%;
+  position: relative;
 }
 #mv .menu li a {
-  height: 100%;
-  display: flex;
-  justify-content: center;
   align-items: center;
+  display: flex;
+  height: 100%;
+  justify-content: center;
 }
 #mv .menu li img.new {
-  position: absolute;
-  top: 10%;
   bottom: auto;
   left: 39%;
+  position: absolute;
+  top: 10%;
   width: 24.005%;
 }
 
 /* yasashii */
 #yasashii {
-  padding: 110px 0 100px;
   background-image: url(../img/yasashii_bg.jpg);
-  background-repeat: no-repeat;
   background-position: right calc(50% + -218px) bottom 57px;
+  background-repeat: no-repeat;
+  padding: 110px 0 100px;
 }
 #yasashii .flex {
   justify-content: flex-start;
@@ -83,8 +98,8 @@ a {
   width: 47.2%;
 }
 #yasashii .flex .txt {
-  width: 37.4%;
   text-align: center;
+  width: 37.4%;
 }
 #yasashii .flex .txt h2 {
   margin-bottom: 36px;
@@ -98,32 +113,31 @@ a {
 
 /* research */
 #research {
-  text-align: center;
+  background-color: #f9f4e4;
   background-image: url(../img/bottom_wave_bg.png), url(../img/bubble_bg.png);
   background-position: center bottom, center bottom;
   background-repeat: repeat-x, no-repeat;
-  background-color: #f9f4e4;
   padding: 103px 0 150px;
+  text-align: center;
 }
 #research h2 {
   margin-bottom: 100px;
 }
-#research .result,
-#research .summary {
+#research .result, #research .summary {
   position: relative;
 }
 #research .result + .result {
   margin-top: 100px;
 }
 #research .result h3 {
+  left: 50%;
   position: absolute;
   top: -41px;
-  left: 50%;
   transform: translateX(-50%);
 }
 #research .result .sub_img {
-  position: absolute;
   left: 71.5%;
+  position: absolute;
   top: 19%;
 }
 #research .summary {
@@ -138,8 +152,8 @@ a {
 }
 #research .summary .content .desc {
   font-size: 16px;
-  width: 58%;
   line-height: 1.9375;
+  width: 58%;
 }
 #research .summary .content span {
   font-weight: bold;
@@ -160,35 +174,35 @@ a {
   padding: 80px 0;
 }
 #story .inner {
-  max-width: 1300px;
   background: url(../img/story_bg.png) 2% -1em/2.24% repeat-y, url(../img/story_bg.png) 98% -1em/2.24% repeat-y;
   background-color: #fffef7;
   border-radius: 1em;
   box-shadow: 0.2em 0.2em 0.5em 0.2em rgb(0 0 0 / 20%);
-  position: relative;
+  max-width: 1300px;
   padding-bottom: 60px;
+  position: relative;
 }
 #story h2 {
-  width: 32.847%;
   margin: 0 auto;
   padding-top: 80px;
+  width: 32.847%;
 }
 #story .icon_new {
-  position: absolute;
-  top: 0px;
-  width: 19.693%;
   left: 15%;
+  position: absolute;
+  top: 0;
+  width: 19.693%;
 }
 #story h2 + h3 {
-  width: 73.77%;
-  margin: 0 auto;
-  position: relative;
   left: -1%;
+  margin: 0 auto;
   padding-bottom: 70px;
+  position: relative;
+  width: 73.77%;
 }
 #story .movie {
-  width: 76.924%;
   margin: 0 auto;
+  width: 76.924%;
 }
 #story .movie li {
   width: 48.6%;
@@ -197,67 +211,67 @@ a {
   padding: 5% 3% 8%;
 }
 #story h4 {
-  width: 59.693%;
-  margin: 0 auto;
-  position: relative;
   left: -1%;
+  margin: 0 auto;
   padding-bottom: 130px;
+  position: relative;
+  width: 59.693%;
 }
 
 #story .recipe {
-  width: 77.31%;
   margin: 0 auto;
+  width: 77.31%;
 }
 #story .recipe h3 {
-  text-align: center;
   padding-bottom: 40px;
+  text-align: center;
 }
 #story .recipe ul {
   justify-content: center;
 }
 #story .recipe li {
-  width: 33.333%;
   margin-bottom: 2%;
+  width: 33.333%;
 }
 #story .recipe li a:hover {
   opacity: 0.7;
 }
 
 .recipe_modal {
-  background: url('../img/modal_recipe01_bg.png') 0 2em/45.3% no-repeat;
+  background: url("../img/modal_recipe01_bg.png") 0 2em/45.3% no-repeat;
   background-color: #fffef7;
-  height: 100%;
   border-radius: 1em;
-  padding: 2%;
   box-sizing: border-box;
+  height: 100%;
   overflow: hidden;
+  padding: 2%;
 }
 #recipe02.recipe_modal {
-  background: url('../img/modal_recipe02_bg.png') 0 2em/45.3% no-repeat;
+  background: url("../img/modal_recipe02_bg.png") 0 2em/45.3% no-repeat;
   background-color: #fffef7;
 }
 #recipe03.recipe_modal {
-  background: url('../img/modal_recipe03_bg.png') 0 2em/45.3% no-repeat;
+  background: url("../img/modal_recipe03_bg.png") 0 2em/45.3% no-repeat;
   background-color: #fffef7;
 }
 #recipe04.recipe_modal {
-  background: url('../img/modal_recipe04_bg.png') 0 2em/45.3% no-repeat;
+  background: url("../img/modal_recipe04_bg.png") 0 2em/45.3% no-repeat;
   background-color: #fffef7;
 }
 #recipe05.recipe_modal {
-  background: url('../img/modal_recipe05_bg.png') 0 2em/45.3% no-repeat;
+  background: url("../img/modal_recipe05_bg.png") 0 2em/45.3% no-repeat;
   background-color: #fffef7;
 }
 
 .recipe_modal > div {
-  overflow-y: scroll;
   height: 100%;
+  overflow-y: scroll;
 }
 .recipe_modal .detail {
-  width: 49.842%;
+  margin-bottom: 4%;
   margin-left: 49.014%;
   min-height: 78%;
-  margin-bottom: 4%;
+  width: 49.842%;
 }
 .recipe_modal .detail h3 img {
   width: 100%;
@@ -269,14 +283,14 @@ a {
   text-align: left;
 }
 .recipe_modal .detail h4 {
-  text-align: left;
-  margin-top: 1.8em;
   border-bottom: 2px dotted #8c765c;
+  margin-top: 1.8em;
   padding-bottom: 1em;
+  text-align: left;
 }
 .recipe_modal .detail ul {
-  width: 100%;
   margin-top: 1em;
+  width: 100%;
 }
 .recipe_modal .detail li {
   color: #664827;
@@ -285,27 +299,27 @@ a {
 }
 .recipe_modal .howto {
   background-color: #fff;
-  border-radius: 2em;
   border: 2px dotted #8c765c;
+  border-radius: 2em;
+  box-sizing: border-box;
+  margin: 0 auto;
+  min-height: 12em;
   padding: 4%;
   padding-bottom: 3%;
-  width: 90%;
-  margin: 0 auto;
-  box-sizing: border-box;
   position: relative;
-  min-height: 12em;
+  width: 90%;
 }
 .recipe_modal .howto h4 {
+  left: 4%;
   position: absolute;
   top: -1.6em;
-  left: 4%;
 }
 .recipe_modal .howto li {
   color: #664827;
   font-size: 16px;
   padding-left: 1em;
-  text-indent: -1em;
   text-align: left;
+  text-indent: -1em;
 }
 .recipe_modal .howto .caption {
   margin-top: 1em;
@@ -316,16 +330,19 @@ a {
 
 /* listen */
 #listen {
-  text-align: center;
   padding: 76px 0 121px;
   position: relative;
+  text-align: center;
 }
 #listen h2 {
   margin-bottom: 69px;
 }
+#listen h2 img {
+  margin-inline: auto;
+}
 #listen .qa {
-  text-align: left;
   margin-bottom: 70px;
+  text-align: left;
 }
 #listen .qa li + li {
   margin-top: 54px;
@@ -342,83 +359,84 @@ a {
 }
 #listen .profile {
   background-image: url(../img/listen_profile_bg.png);
-  background-size: contain;
   background-repeat: no-repeat;
-  text-align: left;
-  padding-top: 47px;
-  padding-left: 30%;
+  background-size: contain;
+  margin-top: 180px;
   padding-bottom: 40px;
+  padding-left: 30%;
+  padding-top: 47px;
+  text-align: left;
 }
 #listen .profile h3 {
   margin-bottom: 36px;
 }
 #listen .profile p {
+  color: #684928;
   font-size: 16px;
   line-height: 2.125;
   width: 86%;
-  color: #684928;
 }
 #listen .profile .sub_img {
-  position: absolute;
-  left: calc(50% - 540px);
   bottom: 0;
+  left: calc(50% - 540px);
+  position: absolute;
 }
 
 /* original */
 #original {
   background-color: #f9f4e4;
-  padding: 101px 0 131px;
   background-image: url(../img/bottom_wave_bg.png), url(../img/bubble_bg.png);
   background-position: center bottom, center bottom;
   background-repeat: repeat-x, no-repeat;
+  padding: 101px 0 131px;
 }
 #original h2 {
-  position: relative;
   left: 39px;
+  position: relative;
 }
 #original .desc {
-  margin-top: -108px;
-  position: relative;
   left: 38px;
   margin-bottom: 30px;
+  margin-top: -108px;
+  position: relative;
 }
 #original .note {
   font-size: 13px;
-  position: relative;
   left: 40px;
   margin-bottom: 73px;
+  position: relative;
 }
 #original .realize {
   text-align: center;
 }
 #original .realize li {
-  width: 47%;
-  border-radius: 18px;
   background-color: #fff;
-  position: relative;
+  border-radius: 18px;
   padding: 54px 0 44px;
+  position: relative;
+  width: 47%;
 }
 #original .realize li h3 {
-  text-align: center;
-  top: -12px;
+  left: 50%;
   margin-bottom: 28px;
   position: absolute;
-  width: 356px;
-  left: 50%;
+  text-align: center;
+  top: -12px;
   transform: translateX(-50%);
+  width: 356px;
 }
 #original .realize li h4 {
   font-size: 20px;
   font-weight: bold;
-  text-align: center;
   margin-bottom: 13px;
+  text-align: center;
 }
 #original .realize p {
-  text-align: left;
   font-size: 16px;
   line-height: 1.9375;
-  padding: 0 8.5%;
   margin-bottom: 43px;
+  padding: 0 8.5%;
+  text-align: left;
 }
 #original .realize .image {
   padding: 0 8%;
@@ -426,38 +444,44 @@ a {
 
 /* voice */
 #voice {
-  text-align: center;
   padding: 108px 0 78px;
+  text-align: center;
 }
 #voice h2 {
   margin-bottom: 56px;
 }
+#voice h2 img {
+  margin-inline: auto;
+}
 #voice p {
   margin-bottom: 47px;
+}
+#voice .sub_ttl img {
+  margin-inline: auto;
 }
 
 /* recipe */
 #recipe {
-  text-align: center;
-  padding: 202px 0 83px;
   background-image: url(../img/bottom_wave_bg.png), url(../img/recipe_bg.png);
-  background-repeat: repeat-x;
   background-position: center top 78px, center top;
+  background-repeat: repeat-x;
+  padding: 202px 0 83px;
+  text-align: center;
 }
 #recipe h2 {
   margin-bottom: 40px;
 }
 #recipe .content {
-  position: relative;
-  padding: 80px 0 73px;
   background-image: url(../img/recipe_content_bg.png);
-  background-repeat: no-repeat;
   background-position: top 20px center;
+  background-repeat: no-repeat;
   background-size: contain;
+  padding: 80px 0 73px;
+  position: relative;
 }
 #recipe .content .photo {
-  position: absolute;
   left: 20px;
+  position: absolute;
   top: 0;
   width: 403px;
 }
@@ -471,51 +495,72 @@ a {
 #recipe .content .desc p {
   font-size: 16px;
   line-height: 2.125;
-  padding-left: 54px;
   max-width: 530px;
+  padding-left: 54px;
 }
 
 /*------------------
 TOPに戻るボタン
 --------------------*/
 #back-top {
-  position: fixed;
   bottom: 3rem;
+  display: none;
+  position: fixed;
   right: 2rem;
   z-index: 9998;
-  display: none;
 }
 #back-top a {
-  width: 231px;
-  display: block;
-  text-decoration: none;
   color: #bbb;
+  display: block;
+  display: inline-block;
+  text-decoration: none;
+  width: 231px;
+  width: fit-content;
 }
 #back-top a:hover {
   color: #000;
 }
 /* arrow icon (span tag) */
 #back-top span {
-  width: 231px;
-  height: 274px;
-  display: block;
   background: url(../img/btn_top.png) center center / contain no-repeat;
+  display: block;
+  height: 42px;
+  width: 153px;
 }
 #back-top.fixed {
   bottom: 6rem;
 }
 #back-top a.top {
-  position: absolute;
+  bottom: 0;
   display: block;
-  bottom: 0px;
-  left: 0px;
   height: 40px;
+  left: 0;
+  position: absolute;
 }
 
 #scroll_top_position {
+  font-size: 0;
   position: absolute;
-  top: 0px;
-  font-size: 0px;
+  top: 0;
+}
+
+.pageTop {
+  padding-inline: 5.5rem 7.8rem;
+}
+.pageTop a {
+  display: block;
+  margin-left: auto;
+  width: fit-content;
+}
+@media screen and (max-width: 1280px) {
+  .pageTop {
+    padding-inline: 6.88vw 9.75vw;
+  }
+}
+@media screen and (max-width: 767px) {
+  .pageTop {
+    padding-block: 3.8rem 0rem;
+  }
 }
 
 @media screen and (min-width: 768px) and (max-width: 1300px) {
@@ -523,8 +568,8 @@ TOPに戻るボタン
     max-width: 94%;
   }
   .movie_modal iframe {
-    width: 80vw;
     height: 45vw;
+    width: 80vw;
   }
 }
 
@@ -550,8 +595,8 @@ TOPに戻るボタン
 
   /* yasashii */
   #yasashii {
-    background-size: 48vw;
     background-position: right 1vw bottom 11vw;
+    background-size: 48vw;
   }
   #yasashii .flex {
     justify-content: center;
@@ -570,8 +615,8 @@ TOPに戻るボタン
     height: 30.23023023vw;
   }
   #listen .profile h3 {
-    width: 57vw;
     margin-bottom: 2vw;
+    width: 57vw;
   }
   #listen .profile p {
     font-size: 1.4vw;
@@ -606,12 +651,12 @@ TOPに戻るボタン
     width: 37vw;
   }
   #recipe .content .desc h3 {
-    width: 49vw;
     margin-bottom: 1.5vw;
+    width: 49vw;
   }
   #recipe .content .desc p {
-    padding-left: 5vw;
     font-size: 1.6vw;
+    padding-left: 5vw;
     width: 48vw;
   }
 }
@@ -630,25 +675,30 @@ TOPに戻るボタン
 
   /* mv */
   #mv {
-    padding: 12.5vw 4vw 0;
-    height: 158.875vw;
     background-image: url(../img/mv_bg_sp.png);
     background-position: center top;
     background-size: cover;
+    height: 158.875vw;
+    padding: 12.5vw 4vw 0;
   }
   #mv h1 {
     margin-bottom: 10.5vw;
   }
   #mv .menu {
     background-image: url(../img/mv_menu_bg_sp.png);
-    max-width: 78.75vw;
+    background-size: cover;
+    border-radius: 1.25rem;
     margin: 0 auto;
+    max-width: 78.75vw;
   }
   #mv .menu li {
-    width: 88%;
+    height: 14vw;
     margin: 0 auto;
-    height: 12.65625vw;
     text-align: left;
+    width: 88%;
+  }
+  #mv .menu li:nth-last-child(1) {
+    display: none;
   }
   #mv .menu li a {
     justify-content: flex-start;
@@ -661,29 +711,29 @@ TOPに戻るボタン
     bottom: -14%;
   }
   #mv .menu li img.new {
-    position: absolute;
-    left: 0%;
-    width: 19%;
     height: auto;
+    left: 0;
+    position: absolute;
+    width: 19%;
   }
 
   /* yasashii */
   #yasashii {
-    padding: 16vw 0 13vw;
     background-position: center top 49.5vw;
     background-size: 88.5vw;
+    padding: 16vw 0 13vw;
   }
   #yasashii .flex {
-    flex-direction: column-reverse;
     align-items: center;
+    flex-direction: column-reverse;
     justify-content: center;
   }
   #yasashii .flex .txt {
     width: 75.9375vw;
   }
   #yasashii .flex .txt h2 {
-    width: 61.40625vw;
     margin: 0 auto 7vw;
+    width: 61.40625vw;
   }
   #yasashii .flex .photo {
     margin: 46vw auto 0;
@@ -692,35 +742,35 @@ TOPに戻るボタン
 
   /* research */
   #research {
-    padding: 15vw 0 22vw;
     background-image: url(../img/bottom_wave_bubble_bg_sp.png);
     background-position: bottom;
     background-size: contain;
+    padding: 15vw 0 22vw;
   }
   #research h2 {
-    width: 85.625vw;
     margin: 0 auto 18vw;
+    width: 85.625vw;
   }
   #research .result {
     padding: 0 5vw;
   }
   #research .result.figure {
     background-image: url(../img/research_result_img02_sp.png);
-    height: 239.6875vw;
+    background-repeat: no-repeat;
     background-size: contain;
-    width: 90%;
+    height: 239.6875vw;
     margin: 0 auto;
     padding-top: 87.5vw;
     position: relative;
-    background-repeat: no-repeat;
+    width: 90%;
   }
   #research .result.figure .figure_box {
-    position: relative;
-    width: 70vw;
-    margin: 0 auto;
     height: 80vw;
+    margin: 0 auto;
     -ms-overflow-style: none; /* IE, Edge */
+    position: relative;
     scrollbar-width: none; /* Firefox */
+    width: 70vw;
   }
   #research .result.figure .figure_box::-webkit-scrollbar {
     display: none; /* Chrome */
@@ -729,85 +779,85 @@ TOPに戻るボタン
     width: 51vw;
   }
   #research .result.figure .figure_box .scroll-wrap img {
-    width: 127vw;
     max-width: inherit;
+    width: 127vw;
   }
   #research .result.figure .figure_box .scroll-wrap {
-    padding: 4vw 0;
     overflow: scroll;
+    padding: 4vw 0;
   }
   #research .result.figure .figure_box .scroll-hint-icon {
-    background-image: url(../img/research_result_img02_figure_icon_sp.png);
     background-color: transparent;
+    background-image: url(../img/research_result_img02_figure_icon_sp.png);
     background-repeat: no-repeat;
     background-size: 13.4375vw;
-    padding: 0;
-    width: 13.4375vw;
     height: 13.4375vw;
+    opacity: 0.4;
+    padding: 0;
+    position: absolute;
     right: -9vw;
     top: 35vw;
-    position: absolute;
-    opacity: 0.4;
     -webkit-transition-duration: 0.3s;
-    -moz-transition-duration: 0.3s;
-    -ms-transition-duration: 0.3s;
-    -o-transition-duration: 0.3s;
-    transition-duration: 0.3s;
+       -moz-transition-duration: 0.3s;
+        -ms-transition-duration: 0.3s;
+         -o-transition-duration: 0.3s;
+            transition-duration: 0.3s;
     -webkit-transition-property: opacity;
-    -moz-transition-property: opacity;
-    -ms-transition-property: opacity;
-    -o-transition-property: opacity;
-    transition-property: opacity;
+       -moz-transition-property: opacity;
+        -ms-transition-property: opacity;
+         -o-transition-property: opacity;
+            transition-property: opacity;
+    width: 13.4375vw;
   }
   #research .result + .result {
     margin-top: 19vw;
   }
   #research .result h3 {
-    width: 46vw;
     top: -6.4vw;
+    width: 46vw;
   }
   #research .result .sub_img.photo {
-    width: 47vw;
-    top: 83vw;
     left: 63.5vw;
+    top: 83vw;
+    width: 47vw;
   }
   #research .result .sub_img.illust {
-    width: 28.4375vw;
-    top: 132vw;
     left: inherit;
     right: 1vw;
+    top: 132vw;
+    width: 28.4375vw;
   }
   #research .summary {
     margin-top: 15.5vw;
   }
   #research .summary h3 {
-    width: 46vw;
     margin: 0 auto 9vw;
+    width: 46vw;
   }
   #research .summary .content {
     flex-direction: column;
     padding: 0 10%;
   }
   #research .summary .content .desc {
-    width: 100%;
     font-size: 3.75vw;
     line-height: 1.41666667;
     order: 0;
+    width: 100%;
   }
   #research .summary .content .desc + img {
+    margin-top: 8vw;
     order: 2;
     width: 100%;
-    margin-top: 8vw;
   }
   #research .summary .content .two_dimensions {
-    order: 1;
     font-size: 3.125vw;
     line-height: 1.5;
     margin-top: 8vw;
+    order: 1;
   }
   #research .summary .content .two_dimensions span {
-    margin-bottom: 2vw;
     display: inline-block;
+    margin-bottom: 2vw;
   }
 
   /* story */
@@ -819,17 +869,17 @@ TOPに戻るボタン
     padding-bottom: 5vw;
   }
   #story .icon_new {
-    width: 27.693%;
     left: 12%;
+    width: 27.693%;
   }
   #story h2 {
-    width: 50.847%;
     padding-top: 11vw;
+    width: 50.847%;
   }
   #story h2 + h3 {
-    width: 80%;
-    left: 0%;
+    left: 0;
     padding-bottom: 10vw;
+    width: 80%;
   }
   #story .movie ul {
     display: block;
@@ -842,10 +892,10 @@ TOPに戻るボタン
     padding: 5vw 0 10vw;
   }
   #story h4 {
-    width: 89%;
-    left: 0%;
-    padding-top: 3vw;
+    left: 0;
     padding-bottom: 20vw;
+    padding-top: 3vw;
+    width: 89%;
   }
   #story .recipe h3 {
     padding-bottom: 4vw;
@@ -854,26 +904,26 @@ TOPに戻るボタン
     display: block;
   }
   #story .recipe li {
-    width: 100%;
     margin-bottom: 2%;
+    width: 100%;
   }
   .recipe_modal {
     background: none !important;
     background-color: #fffef7 !important;
   }
   .recipe_modal .detail {
-    width: 90%;
     margin: 0 auto;
-    min-height: 0px;
     margin-bottom: 5vw;
     margin-top: 5vw;
+    min-height: 0;
+    width: 90%;
   }
   .recipe_modal .detail h3 + p {
     font-size: 3.8vw;
   }
   .recipe_modal .detail > img {
-    width: 70%;
     margin: 0 auto;
+    width: 70%;
   }
   .recipe_modal .detail li {
     font-size: 3.8vw;
@@ -881,14 +931,14 @@ TOPに戻るボタン
 
   .recipe_modal .howto {
     border-radius: 1em;
-    padding: 7%;
-    min-height: 1em;
-    margin-top: 10vw;
     margin-bottom: 5vw;
+    margin-top: 10vw;
+    min-height: 1em;
+    padding: 7%;
   }
   .recipe_modal .howto h4 {
-    top: -4vw;
     left: 4%;
+    top: -4vw;
     width: 28%;
   }
   .recipe_modal .howto h4 img {
@@ -901,8 +951,8 @@ TOPに戻るボタン
     font-size: 3vw;
   }
   .movie_modal iframe {
-    width: 90vw;
     height: 50.625vw;
+    width: 90vw;
   }
 
   /* listen */
@@ -910,12 +960,12 @@ TOPに戻るボタン
     padding: 12vw 0 0;
   }
   #listen h2 {
-    width: 77.96875vw;
     margin: 0 auto 13vw;
+    width: 77.96875vw;
   }
   #listen .qa {
-    padding: 0 11%;
     margin-bottom: 7vw;
+    padding: 0 11%;
   }
   #listen .qa li + li {
     margin-top: 10vw;
@@ -928,20 +978,21 @@ TOPに戻るボタン
     line-height: 1.83333333;
   }
   #listen .point {
-    padding: 0 5%;
     margin-bottom: 12vw;
+    padding: 0 5%;
   }
   #listen .profile {
     background-image: url(../img/listen_profile_bg_sp.png);
-    width: 92%;
+    left: -1vw;
     margin: 0 auto;
+    margin-top: 39vw;
     padding: 9vw 0 0 7vw;
     position: relative;
-    left: -1vw;
+    width: 92%;
   }
   #listen .profile h3 {
-    width: 67.34375vw;
     margin: 0 0 6vw 5.5vw;
+    width: 67.34375vw;
   }
   #listen .profile p {
     font-size: 3.75vw;
@@ -950,50 +1001,50 @@ TOPに戻るボタン
   }
   #listen .profile .sub_img {
     left: 45%;
+    margin-top: -3vw;
+    position: relative;
     transform: translateX(-50%);
     width: 50vw;
-    position: relative;
-    margin-top: -3vw;
   }
 
   /* original */
   #original {
-    padding: 15.5vw 0 23vw;
     background-image: url(../img/bottom_wave_bubble_bg_sp.png);
     background-position: bottom;
     background-size: contain;
+    padding: 15.5vw 0 23vw;
   }
   #original h2 {
     left: -1vw;
-    width: 83.4375vw;
     margin: 0 auto;
+    width: 83.4375vw;
   }
   #original .desc {
-    margin-top: inherit;
     left: 4vw;
-    width: 94.84375vw;
+    margin-top: inherit;
     margin-top: -7vw;
+    width: 94.84375vw;
   }
   #original .note {
     font-size: 3.125vw;
-    margin: -2vw 0 14vw;
     left: 9.5vw;
+    margin: -2vw 0 14vw;
   }
   #original .realize {
     flex-direction: column-reverse;
     padding: 0 10%;
   }
   #original .realize li {
-    width: 100%;
     border-radius: 2.8125vw;
     padding: 8vw 0;
+    width: 100%;
   }
   #original .realize li + li {
     margin-bottom: 14vw;
   }
   #original .realize li h3 {
-    width: 67.5vw;
     top: -2.34375vw;
+    width: 67.5vw;
   }
   #original .realize li h4 {
     font-size: 4.0625vw;
@@ -1013,67 +1064,46 @@ TOPに戻るボタン
     padding: 12vw 5vw 17vw;
   }
   #voice h2 {
-    width: 40.3125vw;
     margin: 0 auto 9vw;
+    width: 40.3125vw;
   }
   #voice p {
-    width: 78.4375vw;
     margin: 0 auto 9vw;
+    width: 78.4375vw;
   }
 
   /* recipe */
   #recipe {
-    padding: 29vw 4.5% 50px;
     background-image: url(../img/recipe_bg_sp.png);
     background-position: center top;
     background-size: contain;
+    padding: 29vw 4.5% 50px;
   }
   #recipe h2 {
     margin-bottom: 5vw;
   }
   #recipe .content {
     background-image: url(../img/recipe_content_bg_sp.png);
-    padding: 16vw 0 0;
     display: flex;
     flex-direction: column-reverse;
+    padding: 16vw 0 0;
   }
   #recipe .content .photo {
-    position: inherit;
-    width: 75vw;
     left: inherit;
     margin: 0 auto;
+    position: inherit;
+    width: 75vw;
   }
   #recipe .content .desc {
-    padding: 0 6vw 0 7vw;
     margin-bottom: 3vw;
+    padding: 0 6vw 0 7vw;
   }
   #recipe .content .desc h3 {
     margin-bottom: 4vw;
   }
   #recipe .content .desc p {
-    padding: 0;
     font-size: 3.75vw;
     line-height: 1.83333333;
-  }
-
-  /*------------------
-TOPに戻るボタン
---------------------*/
-  #back-top {
-    bottom: 8vw;
-    right: 1%;
-  }
-  #back-top a {
-    width: 30vw;
-  }
-  #back-top span {
-    width: 30vw;
-    height: 40vw;
-  }
-  #back-top a.top {
-    height: 10vw;
-  }
-  #back-top.fixed {
-    bottom: 69vw;
+    padding: 0;
   }
 }

@@ -133,7 +133,7 @@ p {
 
 a {
   color: #0d1f6b;
-  text-decoration: underline;
+  /* text-decoration: underline; */
 }
 a:hover {
   text-decoration: none;
@@ -207,7 +207,7 @@ body {
 
 #wrapper {
   width: 100%;
-  min-width: 1200px;
+  /* min-width: 1200px; */
   margin: 0 auto;
   padding: 0;
   text-align: left;
